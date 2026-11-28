@@ -27,19 +27,26 @@ Landing page moderna e interativa desenvolvida para a marca fictícia **Citrax E
 
 ## 📁 Estrutura do Projeto
 
-CITRAX ENERGY/
-
-📂 - index.html
-📂 - style.css
-📂 - script.js
-📂 - img/
-
+```
+citrax-energy/
+├── index.html   estrutura da página
+├── style.css    visual, animações e responsividade
+├── script.js    troca de sabores, cores e menu no celular
+└── img/         lata, laranjas, favicon e imagem de prévia
+```
 
 ---
 
 ## 🖥️ Prévia do Projeto
 
-Em breve…
+![Prévia da landing page Citrax Energy](img/preview.png)
+
+Ver online: https://devrhayaneads-maker.github.io/citrax-energy/
+
+## ▶️ Como abrir no computador
+
+Não precisa instalar nada. É só baixar o repositório e abrir o `index.html` no
+navegador, ou usar a extensão Live Server do VS Code.
 
 ---
 
