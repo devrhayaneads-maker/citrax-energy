@@ -2,6 +2,8 @@
 
 Landing page moderna e interativa desenvolvida para a marca fictícia **Citrax Energy**, focada em design visual, animações e experiência do usuário.
 
+Projeto acadêmico do curso de Análise e Desenvolvimento de Sistemas da UNIVIÇOSA.
+
 ---
 
 ## 🚀 Tecnologias Utilizadas
@@ -20,7 +22,7 @@ Landing page moderna e interativa desenvolvida para a marca fictícia **Citrax E
 - Animações interativas
 - Layout responsivo
 - Interface visual profissional
-- Troca de estilos dinâmicos
+- Troca entre quatro sabores, com as cores e os textos de cada um
 - Efeitos visuais com hover
 
 ---
@@ -65,7 +67,7 @@ Este projeto foi criado com o objetivo de praticar:
 ## 👩‍💻 Desenvolvido por
 
 **Rhayane de Freitas Eloi**  
-Estudante de Análise e Desenvolvimento de Sistemas
+Estudante de Análise e Desenvolvimento de Sistemas na UNIVIÇOSA
 
 🔗 GitHub:  
 https://github.com/devrhayaneads-maker
